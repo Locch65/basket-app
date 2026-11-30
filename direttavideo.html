@@ -24,12 +24,12 @@
 
   <script src="https://embed.twitch.tv/embed/v1.js"></script>
 
-  <script type="module" crossorigin src="/basket-app/assets/modulepreload-polyfill-DMuZVpYu.js"></script>
-  <script type="module" crossorigin src="/basket-app/assets/U14_FN-BXEsead-.js"></script>
-  <script type="module" crossorigin src="/basket-app/assets/myTeamConfig-B-KOp-Db.js"></script>
-  <script type="module" crossorigin src="/basket-app/assets/main-Cjjz2UH_.js"></script>
+  <script type="module" crossorigin src="/basket-app/assets/modulepreload-polyfill-DavrrGHE.js"></script>
+  <script type="module" crossorigin src="/basket-app/assets/U14_FN-Drw0-4rt.js"></script>
+  <script type="module" crossorigin src="/basket-app/assets/myTeamConfig-DwSgOxE8.js"></script>
+  <script type="module" crossorigin src="/basket-app/assets/main-DHIimQRb.js"></script>
   <link rel="stylesheet" crossorigin href="/basket-app/assets/main-DbZ7AZpq.css">
-  <link rel="stylesheet" crossorigin href="/basket-app/assets/direttavideo-CB7xsUth.css">
+  <link rel="stylesheet" crossorigin href="/basket-app/assets/direttavideo-aEJA-J4q.css">
 </head>
 
 <body>
@@ -54,6 +54,7 @@
         <li><button id="hudCtrlBtn" onclick="window.gestisciHud()"><i class="fas fa-layer-group"></i> HUD Control</button></li>
         <li><button id="goLiveBtn" onclick="window.gestisciGoLive()"><i class="fas fa-broadcast-tower"></i> Go Live</button>
         <li><button id="menuFixEventsBtn" onclick="window.ShowFullHistoryPopup(giocatoriObj);"><i class="fas fa-history"></i> Fix Eventi Live</button></li>
+        <li><button id="menuFixSubstitutionsBtn" onclick="window.apriPopupGestioneSub();"><i class="fas fa-history"></i> Fix Cambi</button></li>
         </li>
         <div class="admin-only-menu-item">
             <li class="menu-divider">Sort:</li>
@@ -190,6 +191,9 @@
           <div id="cambio-quintetto-container" style="display: none; justify-content: left; align-items: center; width: 100%;">
               <button id="btn-cambio-quintetto" onclick="window.markCambioQuintetto()" style="background-color: var(--primary, #27ae60); color: white; border: none; padding: 6px 10px; border-radius: 4px; font-size: 1.2rem; font-weight: bold; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.3);">
                   <i class="fas fa-exchange-alt" style="margin-right: 6px;"></i> Cambia Quintetto
+              </button>
+              <button id="btn-gestisci-sub" onclick="window.apriPopupGestioneSub()" style="background-color: #2c3e50; color: white; border: 1px solid #4a6278; padding: 6px 10px; border-radius: 4px; font-size: 1.2rem; font-weight: bold; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.3); margin-left: 6px;">
+                  <i class="fas fa-list-alt" style="margin-right: 6px;"></i> Gestisci Cambi
               </button>
           </div>          
 
